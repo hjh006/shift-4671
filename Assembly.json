@@ -1,0 +1,91 @@
+{
+  "objects": 477,
+  "fixtures": 6,
+  "frames": 336,
+  "unit": "Blender unit",
+  "matrix_errors": {
+    "cut96_97": 2.35581722836157e-33,
+    "cut216_217": 0.0,
+    "return_matrix_max_error": 1.4901161193847656e-08
+  },
+  "min_clearance": {
+    "left_gimbal": 0.009894822864737585,
+    "right_gimbal": 0.009890650539603307,
+    "left_rotor": 0.012034200597554445,
+    "right_rotor": 0.011990316677838564,
+    "cross": 0.016215728298599796,
+    "north": 0.0034970079918368174,
+    "east": 0.0034970079918368174,
+    "south": 0.0034970079918368174,
+    "west": 0.0034970079918368174,
+    "deck_joint": 0.0009999992325901985,
+    "stem_stop_radial": 0.007950610752629268,
+    "cap_retainer": 0.009999983943998814,
+    "return_floor": 0.013500004075467587,
+    "bell_well": 0.007500002160668373,
+    "carbon_pad": 0.0045000017853453755,
+    "connector_roof": 0.1395000021159649
+  },
+  "tilt_peak_degrees": [
+    8.938627585660667,
+    8.958086794606034
+  ],
+  "press_travel": 0.04600001049041749,
+  "contacts": [
+    {
+      "scene": 1,
+      "release": 77,
+      "near_contact_frame": 83,
+      "settle_frame": 83,
+      "minimum_gap": 9.313225746154785e-09,
+      "observed_rebound": 0.0,
+      "end_gap": 9.313225746154785e-09
+    },
+    {
+      "scene": 2,
+      "release": 136,
+      "near_contact_frame": 140,
+      "settle_frame": 141,
+      "minimum_gap": 9.313225746154785e-09,
+      "observed_rebound": 0.0,
+      "end_gap": 9.313225746154785e-09
+    },
+    {
+      "scene": 3,
+      "release": 300,
+      "near_contact_frame": 304,
+      "settle_frame": 313,
+      "minimum_gap": -5.957111716270447e-05,
+      "observed_rebound": 0.008832544088363647,
+      "end_gap": -3.725290298461914e-09
+    }
+  ],
+  "bounds": "Per-frame evaluated geometry. Clearances are radial envelopes and axial stop gaps at named interfaces; no continuous interference or mechanical certification.",
+  "mm_per_unit": 50,
+  "stack_at_216": [
+    -0.14800000190734863,
+    0.027999999076128004,
+    0.10400000083446503,
+    0.3100000023841858
+  ],
+  "framing": {
+    "min_margin": 0.030986805259418826,
+    "frame": 267,
+    "scope": "Selected outer geometry at f1, f97-280 and f336. Excludes presentation fixtures, parked trays and macro shots."
+  },
+  "checks": {
+    "stack": true,
+    "framing": true,
+    "contact_1": true,
+    "contact_2": true,
+    "contact_3": true,
+    "matrices": true,
+    "clearance": true,
+    "final_seating": true,
+    "exploded": true,
+    "tilt": true,
+    "press": true,
+    "trays": true,
+    "shell_and_port": true
+  }
+}

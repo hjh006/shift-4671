@@ -1,0 +1,277 @@
+[
+  {
+    "scene": "S01",
+    "frame": 1,
+    "shell_mesh": {
+      "Lower ergonomic chassis": {
+        "non_manifold_edges": 0,
+        "signed_volume_mm3": 96892.30714672549
+      },
+      "Milled upper chassis": {
+        "non_manifold_edges": 0,
+        "signed_volume_mm3": 16625.895017556795
+      }
+    },
+    "through_port_mm": [
+      10.09986877441406,
+      4.199951171874999
+    ],
+    "socket_depth_mm": 5.550000071525574,
+    "grip_dish_mm": [
+      1.6999999061226845,
+      1.6999999061226845
+    ],
+    "post_wall_checks": [
+      {
+        "post": "K076",
+        "minimum_backset_mm": 3.4204810857772827,
+        "samples": 96
+      },
+      {
+        "post": "K083",
+        "minimum_backset_mm": 3.385031223297119,
+        "samples": 96
+      },
+      {
+        "post": "K090",
+        "minimum_backset_mm": 7.0368170738220215,
+        "samples": 96
+      },
+      {
+        "post": "K106",
+        "minimum_backset_mm": 3.4204840660095215,
+        "samples": 96
+      },
+      {
+        "post": "K113",
+        "minimum_backset_mm": 3.353378176689148,
+        "samples": 96
+      },
+      {
+        "post": "K120",
+        "minimum_backset_mm": 7.036811113357544,
+        "samples": 96
+      }
+    ]
+  },
+  {
+    "scene": "S02",
+    "frame": 97,
+    "shell_mesh": {
+      "Lower ergonomic chassis": {
+        "non_manifold_edges": 0,
+        "signed_volume_mm3": 96892.30714672549
+      },
+      "Milled upper chassis": {
+        "non_manifold_edges": 0,
+        "signed_volume_mm3": 16625.895017556795
+      }
+    },
+    "through_port_mm": [
+      10.09986877441406,
+      4.199951171874999
+    ],
+    "socket_depth_mm": 5.550000071525574,
+    "grip_dish_mm": [
+      1.6999999061226845,
+      1.6999999061226845
+    ],
+    "post_wall_checks": [
+      {
+        "post": "K076",
+        "minimum_backset_mm": 3.4204810857772827,
+        "samples": 96
+      },
+      {
+        "post": "K083",
+        "minimum_backset_mm": 3.385031223297119,
+        "samples": 96
+      },
+      {
+        "post": "K090",
+        "minimum_backset_mm": 7.0368170738220215,
+        "samples": 96
+      },
+      {
+        "post": "K106",
+        "minimum_backset_mm": 3.4204840660095215,
+        "samples": 96
+      },
+      {
+        "post": "K113",
+        "minimum_backset_mm": 3.353378176689148,
+        "samples": 96
+      },
+      {
+        "post": "K120",
+        "minimum_backset_mm": 7.036811113357544,
+        "samples": 96
+      }
+    ]
+  },
+  {
+    "scene": "S02",
+    "frame": 216,
+    "shell_mesh": {
+      "Lower ergonomic chassis": {
+        "non_manifold_edges": 0,
+        "signed_volume_mm3": 96892.30714672549
+      },
+      "Milled upper chassis": {
+        "non_manifold_edges": 0,
+        "signed_volume_mm3": 16625.895017556795
+      }
+    },
+    "through_port_mm": [
+      10.09986877441406,
+      4.199951171874999
+    ],
+    "socket_depth_mm": 5.550000071525574,
+    "grip_dish_mm": [
+      1.6999999061226845,
+      1.6999999061226845
+    ],
+    "post_wall_checks": [
+      {
+        "post": "K076",
+        "minimum_backset_mm": 3.4204810857772827,
+        "samples": 96
+      },
+      {
+        "post": "K083",
+        "minimum_backset_mm": 3.385031223297119,
+        "samples": 96
+      },
+      {
+        "post": "K090",
+        "minimum_backset_mm": 7.0368170738220215,
+        "samples": 96
+      },
+      {
+        "post": "K106",
+        "minimum_backset_mm": 3.4204840660095215,
+        "samples": 96
+      },
+      {
+        "post": "K113",
+        "minimum_backset_mm": 3.353378176689148,
+        "samples": 96
+      },
+      {
+        "post": "K120",
+        "minimum_backset_mm": 7.036811113357544,
+        "samples": 96
+      }
+    ]
+  },
+  {
+    "scene": "S03",
+    "frame": 217,
+    "shell_mesh": {
+      "Lower ergonomic chassis": {
+        "non_manifold_edges": 0,
+        "signed_volume_mm3": 96892.30714672549
+      },
+      "Milled upper chassis": {
+        "non_manifold_edges": 0,
+        "signed_volume_mm3": 16625.895017556795
+      }
+    },
+    "through_port_mm": [
+      10.09986877441406,
+      4.199951171874999
+    ],
+    "socket_depth_mm": 5.550000071525574,
+    "grip_dish_mm": [
+      1.6999999061226845,
+      1.6999999061226845
+    ],
+    "post_wall_checks": [
+      {
+        "post": "K076",
+        "minimum_backset_mm": 3.4204810857772827,
+        "samples": 96
+      },
+      {
+        "post": "K083",
+        "minimum_backset_mm": 3.385031223297119,
+        "samples": 96
+      },
+      {
+        "post": "K090",
+        "minimum_backset_mm": 7.0368170738220215,
+        "samples": 96
+      },
+      {
+        "post": "K106",
+        "minimum_backset_mm": 3.4204840660095215,
+        "samples": 96
+      },
+      {
+        "post": "K113",
+        "minimum_backset_mm": 3.353378176689148,
+        "samples": 96
+      },
+      {
+        "post": "K120",
+        "minimum_backset_mm": 7.036811113357544,
+        "samples": 96
+      }
+    ]
+  },
+  {
+    "scene": "S03",
+    "frame": 336,
+    "shell_mesh": {
+      "Lower ergonomic chassis": {
+        "non_manifold_edges": 0,
+        "signed_volume_mm3": 96892.30714672549
+      },
+      "Milled upper chassis": {
+        "non_manifold_edges": 0,
+        "signed_volume_mm3": 16625.895017556795
+      }
+    },
+    "through_port_mm": [
+      10.09986877441406,
+      4.199951171874999
+    ],
+    "socket_depth_mm": 5.550000071525574,
+    "grip_dish_mm": [
+      1.6999999061226845,
+      1.6999999061226845
+    ],
+    "post_wall_checks": [
+      {
+        "post": "K076",
+        "minimum_backset_mm": 3.4204810857772827,
+        "samples": 96
+      },
+      {
+        "post": "K083",
+        "minimum_backset_mm": 3.385031223297119,
+        "samples": 96
+      },
+      {
+        "post": "K090",
+        "minimum_backset_mm": 7.0368170738220215,
+        "samples": 96
+      },
+      {
+        "post": "K106",
+        "minimum_backset_mm": 3.4204840660095215,
+        "samples": 96
+      },
+      {
+        "post": "K113",
+        "minimum_backset_mm": 3.353378176689148,
+        "samples": 96
+      },
+      {
+        "post": "K120",
+        "minimum_backset_mm": 7.036811113357544,
+        "samples": 96
+      }
+    ]
+  }
+]

@@ -1,0 +1,7 @@
+item,origin,distribution,license_or_basis,credit
+Models / materials / cameras / simulations / images / edit,"Original project work, AI-assisted",Included,"RIGHTS.md, agreed advertising scope",Per existing agreement
+"External third-party footage, audio, brand assets, fonts or stock models",None incorporated as project assets,None,No third-party asset grants required,N/A
+Blender 4.3.2 / Cycles / Bullet,Local production tools,No software redistributed,https://www.blender.org/about/license/,No Blender logo used
+FFmpeg / libx264,Local video tools,No software redistributed,https://ffmpeg.org/legal.html,Encoded video only
+Pillow,Local QA image labels rendered with built-in font,No font file distributed,https://pillow.readthedocs.io/en/stable/about.html#license,Rasterized preview annotation only
+Inspection scripts,"Project work, Blender Python",Included as plain text,RIGHTS.md within applicable upstream terms,Per existing agreement
